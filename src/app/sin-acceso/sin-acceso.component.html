@@ -1,0 +1,19 @@
+<div class="min-h-screen bg-slate-50 flex items-center justify-center">
+  <div class="bg-white border border-slate-200 rounded-2xl shadow-sm p-12 max-w-md w-full text-center">
+    <div class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-6">
+      <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="2">
+        <circle cx="12" cy="12" r="10"/>
+        <line x1="12" y1="8" x2="12" y2="12"/>
+        <line x1="12" y1="16" x2="12.01" y2="16"/>
+      </svg>
+    </div>
+    <h1 class="text-2xl font-bold text-slate-800 mb-2">Acceso Denegado</h1>
+    <p class="text-slate-500 text-sm mb-8">
+      No tienes permisos para ver esta página. Esta sección es solo para administradores.
+    </p>
+    <button (click)="logout()"
+      class="w-full bg-red-600 hover:bg-red-700 text-white font-semibold py-2.5 rounded-lg transition-colors duration-200 text-sm">
+      Cerrar Sesión
+    </button>
+  </div>
+</div>
